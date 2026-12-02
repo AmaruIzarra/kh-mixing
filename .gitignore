@@ -32,3 +32,6 @@ local/
 3d_ref_run/build/
 3d_ref_run/agile
 3d_ref_run/config.mk
+3d_full_run/build/
+3d_full_run/agile
+3d_full_run/config.mk
